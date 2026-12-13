@@ -58,15 +58,3 @@ php artisan test
 ```
 
 De tests staan in `wachtwoord-delen/tests/Feature/SecretTest.php`.
-
-## Opruimen van verlopen links
-
-Voer deze commando's uit in de map `wachtwoord-delen`. `php artisan secrets:prune` wist verlopen links. Laat lokaal `php artisan schedule:work` draaien om dit elke vijf minuten te doen, of gebruik op een server cron:
-
-```
-* * * * * cd /pad/naar/repository/wachtwoord-delen && php artisan schedule:run
-```
-
-## Voor productie
-
-Gebruik HTTPS, zet `APP_ENV=production`, `APP_DEBUG=false` en `SESSION_SECURE_COOKIE=true`, bewaar de `APP_KEY` veilig en houd paden onder `/s/` uit de webserverlogs.
