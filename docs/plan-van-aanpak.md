@@ -21,7 +21,7 @@ Avionics International B.V. krijgt een eigen webtool waarmee een wachtwoord via 
 | 4. Geldigheidsduur | Keuze uit 1 uur, 1 dag (standaard), 1 week, 1 maand of nooit |
 | 5. Aantal keer gebruiken | Getal van 1 tot 99 (standaard 1) of onbeperkt |
 
-Let op: met "nooit" en "onbeperkt" samen blijft een wachtwoord voor altijd bestaan, wat botst met story 3 en 4. De app waarschuwt daarom bij die keuzes. Verwijderen alleen maakt de tool ook nog niet volledig AVG-compliant, het dekt vooral dataminimalisatie en opslagbeperking.
+Let op: met "nooit" en "onbeperkt" samen blijft een wachtwoord voor altijd bestaan. De app waarschuwt daarom bij die keuzes. 
 
 ## Hoe het werkt
 
@@ -36,8 +36,6 @@ flowchart TD
     G -- teller is 0 --> H["Record wissen"]
     G -- teller boven 0 of onbeperkt --> I["Link blijft bestaan"]
 ```
-
-Verlopen links die niemand opent, worden door een geplande taak automatisch gewist.
 
 ## Datamodel, routes en beveiliging
 
